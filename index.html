@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motor Engineering Calculator</title>
+  <meta name="description" content="Browser-based calculators for BLDC, PMSM and induction motor design engineers.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" type="button" aria-expanded="false" aria-controls="sidebar">Menu</button>
+    <span>Motor Engineering Calculator</span>
+  </header>
+
+  <nav id="sidebar" class="sidebar" aria-label="Calculators">
+    <div class="brand">
+      <img src="images/favicon.svg" alt="" width="34" height="34">
+      <div><strong>Motor Engineering</strong><span>Calculator</span></div>
+    </div>
+    <ul id="navList"></ul>
+    <p class="foot">All calculations run in your browser. Nothing is sent to a server.</p>
+  </nav>
+
+  <main id="main" tabindex="-1"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>

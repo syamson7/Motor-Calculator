@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BLDC Motor Design Calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><h1>Motor design</h1><div id="nav"></div></nav>
+<main>
+<section id="elec">
+<h1>Electrical design</h1>
+<div id="tabs"></div>
+<div id="calc">
+<p>Enter what the customer gave you. Leave the rest blank and it will be assumed and flagged. Give at least two of power, speed and torque for a reliable result.</p>
+<div class="g" id="in"></div>
+<div id="steps"></div>
+<div id="out" aria-live="polite"></div>
+<div id="quick"></div>
+</div>
+<div id="wind" hidden></div>
+<div id="defs" hidden></div>
+<div id="notes" hidden></div>
+</section>
+<section id="other" hidden></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

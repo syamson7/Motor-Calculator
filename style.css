@@ -1,0 +1,17 @@
+:root{--bg:#eef1f3;--card:#fff;--ink:#17222c;--mut:#566673;--line:#cdd5dc;--cu:#a9561f;--side:#14303f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f171d;--card:#17232c;--ink:#e6edf2;--mut:#9aabb8;--line:#2d3d49;--cu:#e59455;--side:#0a1f2a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f171d;--card:#17232c;--ink:#e6edf2;--mut:#9aabb8;--line:#2d3d49;--cu:#e59455;--side:#0a1f2a;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 Barlow,sans-serif;background:var(--bg);color:var(--ink);display:flex;min-height:100vh}
+h1,h2{font-family:'Barlow Condensed',sans-serif;margin:0 0 10px}h2{margin-top:22px;border-bottom:2px solid var(--cu)}
+nav{background:var(--side);color:#fff;padding:18px;width:200px;flex:none}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 12px;border-radius:4px}
+nav button{display:block;width:100%;text-align:left;background:none;color:#fff;border:0;margin:3px 0}
+button[aria-pressed=true]{background:var(--cu);color:#fff;border-color:var(--cu)}
+main{flex:1;padding:22px;max-width:980px;min-width:0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+label{font-size:13px;color:var(--mut)}input,select{width:100%;font:inherit;padding:7px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+.x{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card)}td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:nth-child(2){font-weight:600;white-space:nowrap}td:nth-child(3){color:var(--mut);font-size:13px}
+.w{border-left:4px solid var(--cu);background:var(--card);padding:8px 12px;margin:6px 0}
+details{background:var(--card);border:1px solid var(--line);padding:10px 14px;margin:8px 0}summary{font-weight:600;cursor:pointer}
+@media(max-width:700px){body{display:block}nav{width:auto}nav button{display:inline-block;width:auto}main{padding:14px}}
